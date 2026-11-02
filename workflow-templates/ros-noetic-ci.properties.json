@@ -1,0 +1,6 @@
+{
+  "name": "RobOutsourceHub ROS Noetic CI",
+  "description": "Builds and tests a catkin package on ROS 1 Noetic with industrial_ci.",
+  "categories": ["C++", "Python"],
+  "filePatterns": ["package.xml$"]
+}
